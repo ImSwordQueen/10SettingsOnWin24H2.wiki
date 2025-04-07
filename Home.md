@@ -2,8 +2,8 @@ Settings pages:
 
 Home Screen & General Features
 
-• Main page (Works)
-• Search (Untested)
+    • Main page (Works)
+    • Search (Untested)
 
 System
 
