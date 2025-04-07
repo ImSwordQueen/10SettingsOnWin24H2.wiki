@@ -54,6 +54,15 @@ Time & Language
     • Language (Untested)
     • Speech (Untested)
 
+Privacy
+
+    • General (Untested)
+    • Speech (Untested)
+    • Inking & typing personalization (Untested)
+    • Diagnostics & feedback (Untested)
+    • Activity history (Untested)
+    • Apps permissions (Most untested. Most crash the app.)
+
 Accessibility
 
     • Display (Untested)
